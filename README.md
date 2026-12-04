@@ -9,7 +9,7 @@ ESLint plugin for [Node.js's test runner](https://nodejs.org/api/test.html) (`no
 
 ## Requirements
 
-- Node.js v20 or later
+- Node.js v22 or later
 - ESLint v8
 
 ## Installation

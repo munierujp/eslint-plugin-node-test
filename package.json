@@ -3,7 +3,7 @@
   "version": "0.1.1",
   "description": "ESLint plugin for Node.js's test runner (node:test module)",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "repository": {
     "type": "git",
